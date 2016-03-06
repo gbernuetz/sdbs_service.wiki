@@ -1,5 +1,3 @@
-== Simple Dashboard Solution for ServiceNow ==
-
 This is solutions generates an easy to use dashboard of current tasks in Service Now. To use this solution you have to be a customer of Service Now.
 
 This repository contains the server components for this solution.
