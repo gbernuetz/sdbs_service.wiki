@@ -1,4 +1,4 @@
-# Install the service in your Service Now instance
+## Install the service in your Service Now instance
 
 Download the latest release from this repository. There are two files:
 * The update set
