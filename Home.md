@@ -13,3 +13,12 @@ values for groups are displayed in a chart
 3. The list level  
 all records are displayed in a list
 
+
+Indicator level on iPhone:  
+<img src="https://github.com/gbernuetz/sdbs_service/blob/master/images/EN/DBSS_L1_phone5s_PT_en.png" width="250">
+
+Group level on iPhone:  
+<img src="https://github.com/gbernuetz/sdbs_service/blob/master/images/EN/DBSS_L2_phone5s_PT_en.png" width="250">
+
+List level on iPhone:  
+<img src="https://github.com/gbernuetz/sdbs_service/blob/master/images/EN/DBSS_L3_phone5s_PT_en.png" width="250">
