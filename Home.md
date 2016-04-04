@@ -2,7 +2,7 @@ This solution generates an easy to use dashboard of current tasks in Service Now
 
 This repository contains the service components for this solution.
 
-The App to use this solution will be available in some weeks. It's only available for iPhone and iPad in the Apple App Store. The App is a generic solution. You can easily customize the dashboard by configuring the service in Service Now.
+The App to use this solution is available in the [App Store](https://itunes.apple.com/us/app/simple-servicenow-dashboard/id976998805). It's only available for iPhone and iPad in the Apple App Store. The App is a generic solution. You can easily customize the dashboard by configuring the service in Service Now.
 
 The dashboard has 3 display levels:
 
