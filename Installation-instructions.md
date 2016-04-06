@@ -8,7 +8,7 @@ Download the latest release from this repository. There are two files:
 
 1. Login as an admin
 2. Go in plugins and activate the plugin "Custom Charts"
-3. Go in "Retrieved Update Sets" and run "Import Update Set from XML"
+3. Go in "Retrieved Update Sets" and run "Import Update Set from XML" with the file "sys_remote_update_set_....xml".
 4. Preview and commit the update set
 5. In Navigator the application "Dashboard App Service" is now available
 6. Go to Roles and search the role "dbss"
