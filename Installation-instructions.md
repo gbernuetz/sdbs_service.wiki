@@ -15,6 +15,6 @@ Download the latest release from this repository. There are two files:
 7. Assign this role to groups or user which should use the app
 8. Go to Roles and search the role "dbss_admin"
 9. Assign this role to groups or user which should maintain the settings of the dashboard app
-10. Got to "System Definition" / "Scheduled Jobs" and import the XML-File with the scheduled job definition (sysauto_script_SDBS_refresh.xml)
+10. Go to "System Definition" / "Scheduled Jobs" and import the XML-File with the scheduled job definition (sysauto_script_SDBS_refresh.xml)
 11. Set time period for running of the job. Recommendation: 1 hour
-12. Execute the jobs ones with "Execute Now".
+12. Execute the jobs ones by "Execute Now".
