@@ -3,8 +3,8 @@
 This application requires the plugin "Custom Charts".
 
 Download the latest release from this repository. There are two files:
-* The update set
-* A XML-File of the scheduled job
+* The update set (sys_remote_update_set_....xml)
+* A XML-File of the scheduled job (sysauto_script_SDBS_refresh.xml)
 
 1. Login as an admin
 2. Go in plugins and activate the plugin "Custom Charts"
