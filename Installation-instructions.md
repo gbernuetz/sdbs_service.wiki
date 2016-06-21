@@ -12,7 +12,8 @@ Download the latest release from this repository. There are two files:
 4. Preview and commit the update set
 5. In Navigator the application "Dashboard App Service" is now available
 6. Check the Dashboard App service Application for containing configuration data in level 1 - 3
-If no configuration data imported, import the XML-File "sdbs_DemoData.xml". (Go in List of Level 1 and use "Import XML")
+If no configuration data imported, import the XML-File "sdbs_DemoData.xml". 
+(Go in List of Level 1 and use "Import XML")
 7. Go to Roles and search the role "dbss"
 8. Assign this role to groups or user which should use the app
 9. Go to Roles and search the role "dbss_admin"
